@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f1ece2" />
+  <title>Amana Clothing Store — Wear Your Story</title>
+  <meta name="description" content="Amana Clothing Store. Limited-run streetwear from Nairobi. Hoodies, knits, varsity jackets and denim from KSh 1,500. Watch the drop in motion and order on WhatsApp." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <div class="announce">
+    <div class="announce-inner">
+      <span class="announce-left">Nairobi · Kenya</span>
+      <span class="announce-mid">
+        <span class="announce-msg"><span class="dot"></span>Free delivery in Nairobi over KSh 3,000</span>
+        <span class="announce-extra"><span class="dot"></span>M-Pesa accepted</span>
+      </span>
+      <span class="announce-right">Drop 04 — live now</span>
+    </div>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <button class="icon-btn nav-burger" id="menuOpen" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+
+      <a class="brand" href="#top" aria-label="Amana Clothing Store home">
+        <span class="brand-word">AMANA</span>
+        <span class="brand-sub">Clothing Store</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#shop">Shop</a>
+        <a href="#shop" data-nav-filter="new">New In</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#story">Our Story</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchOpen" aria-label="Search products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartOpen" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8h12l1.2 12H4.8L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          <span class="cart-count" id="cartCount" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-head">
+      <a class="mobile-logo-link" href="#top" aria-label="Amana Clothing Store home">
+        <img class="mobile-logo" src="assets/amana-logo.png" alt="Amana Clothing Store" width="1536" height="1024" />
+      </a>
+      <button class="icon-btn" id="menuClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-links" aria-label="Mobile">
+      <a href="#shop"><span>01</span>Shop the drop</a>
+      <a href="#lookbook"><span>02</span>Lookbook</a>
+      <a href="#story"><span>03</span>Our story</a>
+      <a href="#reviews"><span>04</span>Reviews</a>
+      <a href="#newsletter"><span>05</span>Join the list</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <p>Nairobi, Kenya</p>
+      <a href="https://wa.me/254718744581" target="_blank" rel="noopener">0718 744 581</a>
+      <span>M-Pesa · Visa · Mastercard</span>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-media" aria-hidden="true">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero.jpg">
+          <source src="assets/hero-video.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-topline">
+          <a class="hero-logo-link" href="#top" aria-label="Amana Clothing Store home">
+            <img class="hero-logo" src="assets/amana-logo.png" alt="Amana Clothing Store" width="1536" height="1024" />
+          </a>
+          <div class="hero-topline-right">
+            <span class="hero-live"><span class="live-dot"></span> Drop 04 — live now</span>
+            <div class="socials hero-socials" aria-label="Amana social channels">
+              <a href="https://www.facebook.com/amanaclothing" target="_blank" rel="noopener" aria-label="Amana Clothing on Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.06 21v-7.4h2.48l.37-2.88h-2.85V8.9c0-.83.23-1.4 1.43-1.4h1.52V4.93A20.5 20.5 0 0 0 13.8 4.8c-2.2 0-3.7 1.34-3.7 3.8v2.12H7.6v2.88h2.5V21h2.96Z"/></svg>
+              </a>
+              <a href="https://www.tiktok.com/@amanaclothing" target="_blank" rel="noopener" aria-label="Amana Clothing on TikTok">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 4v9.5a4.5 4.5 0 1 1-4-4.47"/><path d="M14 4c.4 2.6 1.8 4 4.5 4.3"/></svg>
+              </a>
+              <a href="https://wa.me/254718744581" target="_blank" rel="noopener" aria-label="Chat with Amana on WhatsApp">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.7 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.6Z"/><path d="M9 9.2c.3 2.4 2.2 4.4 4.6 4.9"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <div class="eyebrow eyebrow-light hero-eyebrow">
+            <span class="eyebrow-line"></span>
+            Nairobi streetwear — Est. 2026
+          </div>
+          <h1 class="hero-title" id="heroTitle">
+            Wear your<br /><em>story<span class="accent-dot">.</span></em>
+          </h1>
+
+          <div class="hero-bottom">
+            <p class="hero-lede">
+              Limited-run hoodies, knits and jackets for the city.
+              Cut clean, priced honest, gone quick. Move through the drop —
+              wear your story, one layer at a time.
+            </p>
+            <div class="hero-actions">
+              <a href="#shop" class="btn btn-bone">
+                Shop the drop
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a href="https://wa.me/254718744581?text=Hi%20Amana!%20I%27d%20like%20to%20place%20an%20order." class="btn btn-ghost" target="_blank" rel="noopener">
+                Order on WhatsApp
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 11.6a8 8 0 0 1-11.7 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.6Z"/><path d="M9 9.2c.3 2.4 2.2 4.4 4.6 4.9"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-proof">
+            <div class="proof-stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9L12 2.8Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9L12 2.8Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9L12 2.8Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9L12 2.8Z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9L12 2.8Z"/></svg>
+            </div>
+            <p><strong>4.9</strong> from 300+ Nairobi orders</p>
+            <span class="hero-proof-sep" aria-hidden="true"></span>
+            <p>Free Nairobi delivery over KSh 3,000</p>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#shop" aria-label="Scroll to shop">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 4v16M6 14l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Curated in Nairobi</span><i>✦</i>
+        <span>Limited runs, no restocks</span><i>✦</i>
+        <span>M-Pesa &amp; card accepted</span><i>✦</i>
+        <span>Countrywide delivery</span><i>✦</i>
+        <span>New pieces every Friday</span><i>✦</i>
+        <span>Curated in Nairobi</span><i>✦</i>
+        <span>Limited runs, no restocks</span><i>✦</i>
+        <span>M-Pesa &amp; card accepted</span><i>✦</i>
+        <span>Countrywide delivery</span><i>✦</i>
+        <span>New pieces every Friday</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="shop section" id="shop" aria-labelledby="shopTitle">
+      <div class="container">
+        <div class="section-head">
+          <div class="reveal">
+            <div class="eyebrow"><span class="eyebrow-line"></span>The drop — 04</div>
+            <h2 class="section-title" id="shopTitle">Pieces with<br /><em>presence.</em></h2>
+          </div>
+          <div class="section-aside reveal">
+            <p>Sixteen winter layers, from KSh 1,500 to 3,000. Each piece is a small run — when it's gone, it's gone.</p>
+            <div class="shop-meta">
+              <span id="resultCount">16 pieces</span>
+              <div class="sort-wrap">
+                <label for="sortSelect" class="sr-only">Sort products</label>
+                <select id="sortSelect">
+                  <option value="featured">Featured</option>
+                  <option value="low">Price: low to high</option>
+                  <option value="high">Price: high to low</option>
+                </select>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-row reveal">
+          <div class="filters" id="filters" role="group" aria-label="Filter products">
+            <button class="filter is-active" data-filter="all">All <span>16</span></button>
+            <button class="filter" data-filter="new">New in <span>4</span></button>
+            <button class="filter" data-filter="hoodies">Hoodies <span>5</span></button>
+            <button class="filter" data-filter="sweatshirts">Sweatshirts <span>5</span></button>
+            <button class="filter" data-filter="jackets">Jackets <span>5</span></button>
+            <button class="filter" data-filter="denim">Denim <span>1</span></button>
+          </div>
+          <p class="filter-note"><span class="live-dot"></span> Free returns within 7 days</p>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+        <div class="shop-foot reveal">
+          <p>Can't decide? <a href="https://wa.me/254718744581" target="_blank" rel="noopener">Message us on WhatsApp</a> — we'll style it with you.</p>
+          <span>KSh 1,500 — 3,000</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="lookbook" id="lookbook" aria-labelledby="lookbookTitle">
+      <div class="lookbook-bg" role="img" aria-label="Model wearing the Amana varsity jacket on location in Nairobi"></div>
+      <div class="lookbook-tint"></div>
+      <div class="container lookbook-inner">
+        <div class="lookbook-copy">
+          <div class="eyebrow eyebrow-light reveal"><span class="eyebrow-line"></span>The concrete collection</div>
+          <h2 id="lookbookTitle" class="reveal">Built for the<br /><em>streets.</em><br />Finished for the night.</h2>
+          <p class="reveal">Photographed on location in Nairobi. Heavy layers, clean lines, nothing loud except the fit.</p>
+          <a href="#shop" class="btn btn-bone reveal">
+            Shop the collection
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+        <div class="lookbook-meta reveal">
+          <div><span>Location</span><strong>Nairobi, KE</strong></div>
+          <div><span>Season</span><strong>Harmattan ’26</strong></div>
+          <div><span>Pieces</span><strong>16 / 16 in stock</strong></div>
+        </div>
+      </div>
+      <div class="lookbook-marquee" aria-hidden="true">
+        <span>AMANA — WEAR YOUR STORY — AMANA — WEAR YOUR STORY — AMANA — WEAR YOUR STORY —</span>
+      </div>
+    </section>
+
+    <section class="standard section" id="story" aria-labelledby="standardTitle">
+      <div class="container">
+        <div class="standard-head">
+          <div class="reveal">
+            <div class="eyebrow"><span class="eyebrow-line"></span>The Amana standard</div>
+            <h2 class="section-title" id="standardTitle">Not fast fashion.<br /><em>Right fashion.</em></h2>
+          </div>
+          <p class="standard-lede reveal">We buy deep on a few pieces instead of wide on many. Fewer, better layers — chosen for fit, warmth and how they wear after the tenth wash.</p>
+        </div>
+
+        <div class="standard-grid">
+          <article class="standard-card reveal">
+            <span class="card-index">01</span>
+            <div class="card-icon">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M16 27s-9-5.6-9-12.2A5.3 5.3 0 0 1 16 11a5.3 5.3 0 0 1 9 3.8C25 21.4 16 27 16 27Z"/></svg>
+            </div>
+            <h3>Chosen by hand</h3>
+            <p>Every piece is picked, worn and tested by the team before it makes the drop. If we wouldn't wear it, we don't sell it.</p>
+          </article>
+          <article class="standard-card reveal">
+            <span class="card-index">02</span>
+            <div class="card-icon">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 9h14v14H4zM18 13h5l5 5v5h-10"/><circle cx="9" cy="25" r="2.4"/><circle cx="24" cy="25" r="2.4"/></svg>
+            </div>
+            <h3>Delivered fast</h3>
+            <p>Nairobi same-day dispatch, 24–48 hours countrywide. Free delivery on orders over KSh 3,000. Pay by M-Pesa or card.</p>
+          </article>
+          <article class="standard-card reveal">
+            <span class="card-index">03</span>
+            <div class="card-icon">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M27 16a11 11 0 1 1-3.2-7.8"/><path d="M27 5v7h-7"/></svg>
+            </div>
+            <h3>Easy exchanges</h3>
+            <p>Wrong size? Swap it within 7 days, no questions. We keep it simple so you can keep the piece you actually love.</p>
+          </article>
+        </div>
+
+        <div class="standard-band reveal">
+          <div class="band-thumb"><img src="assets/products/alpha-varsity.jpg" alt="Alpha varsity jacket detail" loading="lazy" /></div>
+          <p>“Layers you keep. Prices that make sense.”</p>
+          <a href="#shop">Find your fit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <div class="reviews-head reveal">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span>Word on the street</div>
+          <h2 id="reviewsTitle">Worn &amp; <em>rated.</em></h2>
+          <div class="reviews-score">
+            <strong>4.9</strong>
+            <div>
+              <div class="proof-stars">
+                <svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9L12 2.8Z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9L12 2.8Z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9L12 2.8Z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9L12 2.8Z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9L12 2.8Z"/></svg>
+              </div>
+              <span>Based on 312 verified orders</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>“The varsity is heavier than I expected — in a good way. Wore it to a shoot and three people asked where it's from.”</blockquote>
+            <footer><span class="avatar">BK</span><div><strong>Brian K.</strong><span>Westlands, Nairobi</span></div><em>Alpha Varsity</em></footer>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>“Ordered the Bronx hoodie on a Friday, had it by Saturday lunch. The fit is clean and it hasn't lost shape.”</blockquote>
+            <footer><span class="avatar">WM</span><div><strong>Wanjiku M.</strong><span>Kilimani, Nairobi</span></div><em>Bronx Hoodie</em></footer>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>“The video on the site sold me — I saw the fit in motion, ordered on WhatsApp and had it the next day. Ended up with two pieces.”</blockquote>
+            <footer><span class="avatar">OT</span><div><strong>Otieno T.</strong><span>Mombasa</span></div><em>Frostline Denim</em></footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletterTitle">
+      <div class="container newsletter-inner">
+        <div class="newsletter-copy reveal">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span>The list</div>
+          <h2 id="newsletterTitle">First access,<br /><em>always.</em></h2>
+          <p>Drop alerts before the public, restock notes, and once-a-month styling from Nairobi. No noise.</p>
+        </div>
+        <form class="newsletter-form reveal" id="newsletterForm" novalidate>
+          <div class="field">
+            <label for="email" class="sr-only">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@email.com" autocomplete="email" required />
+            <button type="submit" aria-label="Join the list">
+              <span>Join the list</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <p class="form-note">By joining you agree to our privacy policy. Unsubscribe anytime.</p>
+          <p class="form-msg" id="newsletterMsg" role="status"></p>
+        </form>
+        <div class="newsletter-seal" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><defs><path id="circlePath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circlePath">AMANA · CLOTHING STORE · NAIROBI · WEAR YOUR STORY ·</textPath></text><text class="seal-a" x="60" y="72">A</text></svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top container">
+      <div class="footer-brand">
+        <a href="#top" class="brand-footer-logo" aria-label="Amana Clothing Store home">
+          <img class="footer-logo" src="assets/amana-logo.png" alt="Amana Clothing Store" width="1536" height="1024" loading="lazy" />
+        </a>
+        <p>Wear your story.<br />Layers for the city, made to be kept.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/amanaclothing" target="_blank" rel="noopener" aria-label="Amana Clothing on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.06 21v-7.4h2.48l.37-2.88h-2.85V8.9c0-.83.23-1.4 1.43-1.4h1.52V4.93A20.5 20.5 0 0 0 13.8 4.8c-2.2 0-3.7 1.34-3.7 3.8v2.12H7.6v2.88h2.5V21h2.96Z"/></svg></a>
+          <a href="https://www.tiktok.com/@amanaclothing" target="_blank" rel="noopener" aria-label="Amana Clothing on TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 4v9.5a4.5 4.5 0 1 1-4-4.47"/><path d="M14 4c.4 2.6 1.8 4 4.5 4.3"/></svg></a>
+          <a href="https://wa.me/254718744581" target="_blank" rel="noopener" aria-label="Chat with Amana on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.7 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.6Z"/><path d="M9 9.2c.3 2.4 2.2 4.4 4.6 4.9"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <a href="#shop">All pieces</a>
+        <a href="#shop" data-nav-filter="hoodies">Hoodies</a>
+        <a href="#shop" data-nav-filter="sweatshirts">Sweatshirts</a>
+        <a href="#shop" data-nav-filter="jackets">Jackets</a>
+        <a href="#shop" data-nav-filter="denim">Denim</a>
+      </div>
+      <div class="footer-col">
+        <h3>Help</h3>
+        <a href="#" data-help="sizes">Size guide</a>
+        <a href="#" data-help="delivery">Delivery &amp; returns</a>
+        <a href="#" data-help="mpesa">How to pay with M-Pesa</a>
+        <a href="https://wa.me/254718744581" target="_blank" rel="noopener">Contact us</a>
+      </div>
+      <div class="footer-col">
+        <h3>Visit</h3>
+        <p>Bihi Towers, 2nd floor<br />Moi Avenue, Nairobi</p>
+        <p>Mon–Sat · 9am–7pm<br />Sun · 11am–4pm</p>
+        <a href="mailto:hello@amana.store">hello@amana.store</a>
+      </div>
+      <div class="footer-col footer-pay">
+        <h3>Payments</h3>
+        <div class="pay-badges">
+          <span>M-PESA</span><span>VISA</span><span>MC</span>
+        </div>
+        <p class="pay-note">Secure checkout.<br />Countrywide delivery.</p>
+      </div>
+    </div>
+
+    <div class="footer-wordmark" aria-hidden="true"><span>AMANA</span></div>
+
+    <div class="footer-bottom container">
+      <span>© <span id="year">2026</span> Amana Clothing Store. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <span>Made in Nairobi <span class="ke-flag" aria-hidden="true"></span></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="scrim" id="scrim"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-labelledby="cartTitle">
+    <header class="cart-head">
+      <div>
+        <span class="cap-eyebrow">Your bag</span>
+        <h2 id="cartTitle">The pieces <span id="cartItemsLabel">(0)</span></h2>
+      </div>
+      <button class="icon-btn" id="cartClose" aria-label="Close cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </header>
+    <div class="cart-ship">
+      <p id="shipMessage">Add KSh 3,000 for free Nairobi delivery.</p>
+      <div class="ship-track"><span id="shipBar"></span></div>
+    </div>
+    <div class="cart-body" id="cartBody"></div>
+    <footer class="cart-foot">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cartTotal">KSh 0</strong>
+      </div>
+      <p class="cart-note">Delivery calculated at checkout · Free over KSh 3,000</p>
+      <button class="btn btn-ink btn-full" id="checkoutBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 11.6a8 8 0 0 1-11.7 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.6Z"/><path d="M9 9.2c.3 2.4 2.2 4.4 4.6 4.9"/></svg>
+        Checkout on WhatsApp
+      </button>
+      <button class="cart-continue" id="cartContinue">Continue shopping</button>
+      <div class="cart-pay"><span>M-PESA</span><span>VISA</span><span>Mastercard</span></div>
+    </footer>
+  </aside>
+
+  <dialog class="quickview" id="quickView" aria-labelledby="qvName">
+    <button class="qv-close" id="qvClose" aria-label="Close product view">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg>
+    </button>
+    <div class="qv-grid">
+      <div class="qv-media">
+        <img id="qvImage" src="" alt="" />
+        <div class="qv-tag" id="qvTag">New in</div>
+        <span class="qv-media-note">Amana · Nairobi</span>
+      </div>
+      <div class="qv-info">
+        <div class="qv-breadcrumb"><span id="qvCategory">Hoodies</span><span>Drop 04</span></div>
+        <h2 id="qvName">Product</h2>
+        <p class="qv-price" id="qvPrice">KSh 0</p>
+        <p class="qv-desc" id="qvDesc"></p>
+        <div class="qv-block">
+          <div class="qv-label"><span>Select size</span><button type="button" class="qv-sizeguide" data-help="sizes">Size guide</button></div>
+          <div class="size-options" id="qvSizes"></div>
+        </div>
+        <div class="qv-actions">
+          <div class="qty" aria-label="Quantity">
+            <button type="button" id="qvMinus" aria-label="Decrease quantity">−</button>
+            <span id="qvQty">1</span>
+            <button type="button" id="qvPlus" aria-label="Increase quantity">+</button>
+          </div>
+          <button class="btn btn-ink btn-full" id="qvAdd">Add to bag</button>
+        </div>
+        <div class="qv-perks">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16v12H4zM4 11h16"/></svg> Free delivery over KSh 3,000</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v6h-6"/></svg> 7-day exchanges</span>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="search-modal" id="searchModal" aria-labelledby="searchTitle">
+    <div class="search-head">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+        <label for="searchInput" class="sr-only">Search the store</label>
+        <input id="searchInput" type="search" placeholder="Search hoodies, jackets, knits…" autocomplete="off" />
+        <button class="icon-btn" id="searchClose" aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg>
+        </button>
+      </div>
+      <p class="search-hint" id="searchTitle">Try “varsity”, “denim”, “hoodie”…</p>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </dialog>
+
+  <dialog class="info-modal" id="infoModal" aria-labelledby="infoTitle">
+    <button class="qv-close" id="infoClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg>
+    </button>
+    <div class="info-content" id="infoContent"></div>
+  </dialog>
+
+  <div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
